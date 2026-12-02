@@ -1,6 +1,3 @@
-# MinTK-Eval
-MintK Evaluation Edition — reduce AI token usage with zero-egress deployment.
-
 # MinTK
 
 ## Reduce AI Token Usage — Inside Your Own Environment
