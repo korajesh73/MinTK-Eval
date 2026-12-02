@@ -1,110 +1,52 @@
-# MinTK
+# MinTK Evaluation
 
-## Reduce AI Token Usage — Inside Your Own Environment
+MinTK is a customer-hosted AI gateway that measures and can reduce avoidable
+request overhead before traffic reaches the AI provider you configure.
 
-MinTK is a token optimization tool that **compresses and prunes AI request tokens** to help reduce unnecessary token usage before requests are sent to your configured Large Language Model (LLM).
+This repository is the public home for the MinTK evaluation program. It does
+not contain MinTK's proprietary source code, production build system, or
+customer credentials.
 
-### 🔒 Zero Egress
+## What the evaluation is for
 
-**MinTK runs inside your environment.**
+Use an evaluation build to test MinTK with your own representative workload:
 
-Your application data does not need to pass through a MinTK cloud service.
+1. keep the gateway in your environment;
+2. point a supported client at its local endpoint;
+3. compare provider-reported usage before and after; and
+4. decide whether the observed result justifies a broader pilot.
 
-MinTK processes the request within your environment and sends the resulting request only to the LLM endpoints you have configured.
+Savings are workload-, model-, provider-, and configuration-dependent. Do not
+use illustrative examples or a single run as a cost-saving commitment.
 
-```text
-Your Application
-       │
-       ▼
-     MinTK
-       │
-       ├── Token Compression
-       ├── Token Pruning
-       └── Optimization
-       │
-       ▼
-Your Configured LLM
-```
+## Availability
 
-## Why MinTK?
+**There is no public evaluation binary or GitHub Release today.**
 
-AI applications can consume significant numbers of tokens. Reducing unnecessary tokens can help reduce AI usage and associated costs.
+That is deliberate: a public release must have a versioned package, a published
+SHA-256 checksum, a scope-limited evaluation licence, and tested installation
+instructions. Until those are available, do not download MinTK from an
+unofficial mirror or an attachment claiming to be an evaluation build.
 
-MinTK is designed to optimize AI requests while allowing the processing to remain inside your environment.
-
-## See It for Yourself
-
-In one test:
-
-| Configuration | Token Usage |
-|---|---:|
-| Without MinTK | 185 tokens |
-| With MinTK | 46 tokens |
-| Reduction | **75%** |
-
-> This is an example result from a specific test. Actual savings will vary depending on the workload, prompt, model, and configuration.
-
-## 🚀 Try MinTK
-
-Download the **MinTK Evaluation Edition**, install it in your own environment, connect it to your configured LLM, and measure the results yourself.
-
-**Download the latest evaluation release**
-
-## Quick Start
-
-### 1. Download
-
-Download the MinTK Evaluation Edition for your environment.
-
-### 2. Install
-
-Install MinTK inside your environment.
-
-### 3. Configure
-
-Configure MinTK to use your approved LLM endpoint.
-
-### 4. Run
-
-Run MinTK with the included example or your own test workload.
-
-### 5. Compare
-
-Compare token usage with and without MinTK.
-
-**Download → Install → Configure → Run → Measure**
-
-## 🔐 Security and Privacy
-
-MinTK is designed for **zero-egress deployment**.
-
-MinTK runs within the customer's environment and does not require application data to be sent to a MinTK-hosted cloud service for token optimization.
-
-Your LLM connection is determined by the endpoints configured in your environment.
-
-## Evaluation Edition
-
-This repository provides an evaluation edition of MinTK so developers and organizations can test MinTK in their own environments.
-
-The evaluation edition may have limitations compared with the commercial or enterprise edition.
-
-## 💬 Feedback
-
-We want to hear from developers and organizations testing MinTK.
-
-If you find a problem, have a question, or have an idea for improvement, open a GitHub Issue.
-
-**Please do not include confidential or sensitive application data in GitHub Issues.**
+When an evaluation release is published, it will appear in this repository's
+[Releases](../../releases) page with its checksum and supported platforms.
 
 ## Documentation
 
-- Installation Guide
-- Configuration Guide
-- Zero Egress Architecture
-- Troubleshooting
+- [Evaluation scope and safety](docs/evaluation.md)
+- [Installation and verification](docs/installation.md)
 
-## About MinTK
+## Data boundary
 
-MinTK is designed to help organizations reduce unnecessary AI token usage while maintaining control of their data and deployment environment.
+MinTK is intended to run in the customer's environment. It does not require a
+MinTK-hosted service to process AI prompts or replies. Requests are sent to the
+AI-provider endpoint that the evaluator configures. The evaluator remains
+responsible for its provider account, network controls, credentials, and data
+handling obligations.
 
-**Website:** https://MinTK.io
+## Feedback
+
+Use [Issues](../../issues) for reproducible product feedback. Do not include
+prompts, replies, credentials, customer data, or internal endpoint details.
+
+For product information, visit [mintk.io](https://mintk.io/).
