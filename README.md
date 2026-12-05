@@ -21,15 +21,15 @@ use illustrative examples or a single run as a cost-saving commitment.
 
 ## Availability
 
-**There is no public evaluation binary or GitHub Release today.**
+**MinTK 1.1.14 Preview** is available for testing:
+[Download from Releases](https://github.com/korajesh73/MinTK-Eval/releases/tag/v1.1.14-preview.1)
 
-That is deliberate: a public release must have a versioned package, a published
-SHA-256 checksum, a scope-limited evaluation licence, and tested installation
-instructions. Until those are available, do not download MinTK from an
-unofficial mirror or an attachment claiming to be an evaluation build.
+- Desktop edition only, for macOS, Windows and Linux. MinTK Enterprise is not distributed here.
+- These preview builds are not yet signed or notarised; your system will warn you on first launch. See the release notes for how to open them.
+- A licence key is required. Get a free Personal licence at https://mintk.io.
+- Verify every download against `SHA256SUMS` before opening it.
 
-When an evaluation release is published, it will appear in this repository's
-[Releases](../../releases) page with its checksum and supported platforms.
+Download MinTK only from this repository's Releases page or from mintk.io. Do not use unofficial mirrors or attachments that claim to be MinTK builds.
 
 ## Documentation
 
