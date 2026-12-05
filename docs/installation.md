@@ -2,15 +2,19 @@
 
 ## Current status
 
-No MinTK Evaluation artifact has been published in this repository yet. There
-is therefore nothing to download or install from GitHub at this time.
+**MinTK 1.1.14 Preview** is available for testing from this repository's
+[Releases page](https://github.com/korajesh73/MinTK-Eval/releases/tag/v1.1.14-preview.1):
+Desktop edition only, for macOS, Windows and Linux. MinTK Enterprise is not
+distributed here.
 
-Do not substitute a binary from a fork, file-sharing link, or email attachment.
-A legitimate evaluation release will be attached to the repository's
-[Releases](../../releases) page and will identify its exact version, supported
-platform, SHA-256 checksum, and licence terms.
+These preview builds are not yet signed or notarised, so your system will warn
+you on first launch. A licence key is required; get a free Personal licence at
+https://mintk.io.
 
-## Verification procedure for a future release
+Download MinTK only from this repository's Releases page or from mintk.io. Do
+not substitute a binary from a fork, file-sharing link, or email attachment.
+
+## Verification procedure
 
 Before installing a published artifact:
 
