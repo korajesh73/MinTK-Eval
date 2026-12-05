@@ -35,7 +35,7 @@ Windows: Get-FileHash <artifact> -Algorithm SHA256
 
 ## First-run safety checks
 
-After a future installation, confirm the build version, make sure the local
+After installation, confirm the build version, make sure the local
 gateway is reachable only as intended, and test with a non-sensitive request.
 Do not put provider credentials into shell history, source control, or GitHub
 Issues.
